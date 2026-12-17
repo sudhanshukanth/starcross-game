@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sudhanshukanth.github.io/starcross-game/sitemap.xml
